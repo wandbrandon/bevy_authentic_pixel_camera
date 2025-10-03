@@ -1,0 +1,33 @@
+[package]
+name = "bevy_authentic_pixel_camera"
+version = "0.1.0"
+authors = [
+  "Brandon Wand <wandbrandon@icloud.com>",
+]
+edition = "2024"
+description = "A Bevy plugin for authentic pixel art camera rendering."
+readme = "README.md"
+repository = "https://github.com/wandbrandon/bevy_authentic_pixel_camera"
+keywords = ["2d", "bevy", "graphics", "pixel-art", "pixels"]
+categories = ["game-development", "graphics"]
+exclude = ["assets/**", "devenv*"]
+license = "MIT"
+
+[dependencies]
+bevy = { version = "0.17.1", default-features = true, features = [
+  "bevy_core_pipeline",
+  "bevy_render",
+  "bevy_sprite",
+  "bevy_window",
+] }
+
+[dev-dependencies]
+bevy = { version = "0.17.1", default-features = false, features = [
+  "bevy_asset",
+  "bevy_state",
+  "bevy_winit",
+  "multi_threaded",
+  "png",
+  "wayland",
+  "x11",
+] }
